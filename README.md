@@ -2,7 +2,7 @@
 
 A self-growing garden, tended by a bot. Every 8 hours, new seeds are planted and existing plants grow.
 
-**Day 694** · ☁️  Overcast · 640 plants · 640 fully grown
+**Day 695** · 🌤  Partly cloudy · 640 plants · 640 fully grown
 
 ```
 ┌──────────────────────────────────────────┐
@@ -34,5 +34,5 @@ A self-growing garden, tended by a bot. Every 8 hours, new seeds are planted and
 | 🍄 Mushroom | 60 | `. ○ ♨` |
 | 🌿 Vine | 57 | `. ~ ≈ ❋` |
 
-*Last tended: 2026-12-06 13:00 UTC*
+*Last tended: 2026-12-06 22:45 UTC*
 *This garden grows automatically via GitHub Actions.*
